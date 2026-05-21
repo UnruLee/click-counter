@@ -12,7 +12,7 @@ function App() {
         <div className="count">{count}</div>
 
         <button onClick={() => setCount(count + 1)}>
-          Click Me
+          Click Me to Count
         </button>
       </div>
     </div>
